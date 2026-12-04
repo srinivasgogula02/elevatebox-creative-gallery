@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse the Meta ads currently active for TriQ Grand Restore.">
+  <title>Grand Restore live ads · TriQ · Elevatebox</title>
+  <link rel="stylesheet" href="/gallery.css">
+</head>
+<body class="product-page">
+  <header class="site-header">
+    <div class="wrap product-mast">
+      <a href="/?brand=triq"><img class="wordmark" src="/logos/elevatebox.png" width="144" height="40" alt="Elevatebox creative gallery"></a>
+      <a href="/?brand=triq"><span aria-hidden="true">←</span> TriQ gallery</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="product-heading">
+      <div>
+        <img class="brand-mark" src="/logos/triq.png" width="65" height="34" alt="TriQ">
+        <h1>Grand Restore</h1>
+      </div>
+      <a class="store-link" href="https://triqpharma.com/products/grand-restore">View product <span aria-hidden="true">↗</span></a>
+    </div>
+    <section aria-labelledby="live-ads">
+      <div class="section-heading">
+        <div>
+          <h2 id="live-ads"><span class="live-dot"></span>Live ads <small id="count"></small></h2>
+          <p role="status">Loading live ads…</p>
+        </div>
+        <button id="refresh" type="button">Refresh</button>
+      </div>
+      <div class="grid" id="gallery"></div>
+      <noscript>Enable JavaScript to load the live ads.</noscript>
+    </section>
+  </main>
+  <script type="module" src="/live-product.js"></script>
+</body>
+</html>
